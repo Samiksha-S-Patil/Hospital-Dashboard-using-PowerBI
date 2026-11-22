@@ -76,4 +76,5 @@ This project helps analyze patient admissions, waiting times, patient demographi
 
 ## Screenshort
 https://github.com/Samiksha-S-Patil/Hospital-Dashboard-using-PowerBI/blob/main/Monthly%20Dashboard.png
+
 https://github.com/Samiksha-S-Patil/Hospital-Dashboard-using-PowerBI/blob/main/Yearly%20Dashboard.png
