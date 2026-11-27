@@ -20,7 +20,6 @@ This project helps analyze patient admissions, waiting times, patient demographi
 ## 🛠️ Technologies & Tools Used
 
 - Microsoft Power BI
-- Microsoft Excel
 
 ## 📊 Dataset Information
 
@@ -34,10 +33,7 @@ This project helps analyze patient admissions, waiting times, patient demographi
 1. **Monthly View:** Analyzes monthly patient admissions, waiting times, satisfaction scores, and referrals.
 
 2. **Consolidated View:** Provides an overall summary of hospital performance and key metrics.
-
-3. **Patient Details:** Displays patient-level information, including demographics, admission status, waiting time, and department referrals.
-
-4. **Key Takeaways:** Highlights important findings and analytical insights from hospital data.
+   
 
 ## 🔍 Key Performance Indicators (KPIs)
 
